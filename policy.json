@@ -1,0 +1,12 @@
+{
+  "flush_l": {
+    "A": 12,
+    "B": 9
+  },
+  "min_pressure_kpa": 110,
+  "flush_continuity_s": 15,
+  "valid_customer_paths": {
+    "f1": "cup-1",
+    "f2": "cup-2"
+  }
+}

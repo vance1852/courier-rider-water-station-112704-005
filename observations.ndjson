@@ -1,0 +1,21 @@
+{"seq": 1, "device": "f1", "kind": "filter", "at": 0, "serial": "A-71", "type": "A", "epoch": 6}
+{"seq": 2, "device": "f2", "kind": "filter", "at": 0, "serial": "B-12", "type": "B", "epoch": 1, "approved": "cert-B12"}
+{"seq": 3, "device": "supply", "kind": "counter", "at": 0, "epoch": 3, "pulses": 980}
+{"seq": 4, "device": "desk", "kind": "serve", "at": 0, "unit": "f2", "ref": "C8", "until": 50}
+{"seq": 5, "device": "desk", "kind": "flush", "at": 4, "unit": "f1", "ref": "F7", "epoch": 6}
+{"seq": 6, "device": "f1", "kind": "valve", "at": 6, "operation": "F7", "position": "drain", "stage": "received"}
+{"seq": 7, "device": "supply", "kind": "pressure", "from": 5, "until": 16, "kpa": 95}
+{"seq": 8, "device": "f1", "kind": "valve", "at": 16, "operation": "F7", "position": "drain", "stage": "actual"}
+{"seq": 9, "device": "drain", "kind": "drain_hold", "from": 16, "until": 34, "unit": "f1", "verified": true}
+{"seq": 10, "device": "supply", "kind": "counter", "at": 17, "epoch": 3, "pulses": 990}
+{"seq": 11, "device": "f2", "kind": "tap", "from": 18, "until": 42, "ref": "C8", "local_pulses": 140}
+{"seq": 12, "device": "supply", "kind": "counter", "at": 32, "epoch": 3, "pulses": 141}
+{"seq": 13, "device": "drain", "kind": "drain_hold", "from": 34, "until": 45, "unit": "f1", "verified": false}
+{"seq": 14, "device": "supply", "kind": "counter", "at": 40, "epoch": 4, "pulses": 0}
+{"seq": 15, "device": "desk", "kind": "flush", "at": 54, "unit": "f1", "ref": "F8", "epoch": 6}
+{"seq": 16, "device": "f1", "kind": "valve", "at": 55, "operation": "F8", "position": "drain", "stage": "actual"}
+{"seq": 17, "device": "drain", "kind": "drain_hold", "from": 55, "until": 80, "unit": "f1", "verified": true}
+{"seq": 18, "device": "supply", "kind": "pressure", "from": 55, "until": 80, "kpa": 130}
+{"seq": 19, "device": "supply", "kind": "counter", "at": 55, "epoch": 4, "pulses": 3}
+{"seq": 20, "device": "supply", "kind": "counter", "at": 79, "epoch": 4, "pulses": 249}
+{"seq": 21, "device": "f1", "kind": "valve", "at": 10, "arrived": 82, "operation": "F7", "position": "drain", "stage": "actual"}

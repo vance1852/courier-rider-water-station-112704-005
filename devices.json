@@ -1,0 +1,23 @@
+{
+  "f1": {
+    "branch": "supply",
+    "local_meter": false
+  },
+  "f2": {
+    "branch": "supply",
+    "local_meter": true
+  },
+  "supply": {
+    "modulus": 1024,
+    "pulses_per_l": 20
+  },
+  "drain": {
+    "zones": [
+      "f1",
+      "f2"
+    ]
+  },
+  "desk": {
+    "kind": "duty"
+  }
+}

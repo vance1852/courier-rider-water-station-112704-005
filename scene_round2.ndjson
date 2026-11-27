@@ -1,0 +1,21 @@
+{"seq": 1, "device": "f1", "kind": "filter", "at": 0, "serial": "A-72", "type": "A", "epoch": 7}
+{"seq": 2, "device": "f2", "kind": "filter", "at": 0, "serial": "B-13", "type": "B", "epoch": 4}
+{"seq": 3, "device": "supply", "kind": "counter", "at": 0, "epoch": 9, "pulses": 40}
+{"seq": 4, "device": "desk", "kind": "flush", "at": 2, "unit": "f2", "ref": "F20", "epoch": 4}
+{"seq": 5, "device": "f2", "kind": "valve", "at": 3, "operation": "F20", "position": "drain", "stage": "actual"}
+{"seq": 6, "device": "drain", "kind": "drain_hold", "from": 3, "until": 22, "unit": "f2", "verified": true}
+{"seq": 7, "device": "supply", "kind": "pressure", "from": 0, "until": 60, "kpa": 140}
+{"seq": 8, "device": "f2", "kind": "tap", "from": 3, "until": 22, "ref": "F20", "local_pulses": 200}
+{"seq": 9, "device": "supply", "kind": "counter", "at": 22, "epoch": 9, "pulses": 250}
+{"seq": 10, "device": "f2", "kind": "valve", "at": 22, "operation": "F20", "position": "cup-2", "stage": "actual"}
+{"seq": 11, "device": "supply", "kind": "counter", "at": 30, "epoch": 10, "pulses": 0}
+{"seq": 12, "device": "desk", "kind": "flush", "at": 32, "unit": "f1", "ref": "F21", "epoch": 7}
+{"seq": 13, "device": "f1", "kind": "valve", "at": 33, "operation": "F21", "position": "drain", "stage": "actual"}
+{"seq": 14, "device": "drain", "kind": "drain_hold", "from": 33, "until": 55, "unit": "f1", "verified": true}
+{"seq": 15, "device": "f2", "kind": "tap", "from": 36, "until": 52, "ref": "C20", "local_pulses": 100}
+{"seq": 16, "device": "supply", "kind": "counter", "at": 33, "epoch": 10, "pulses": 0}
+{"seq": 17, "device": "supply", "kind": "counter", "at": 55, "epoch": 10, "pulses": 300}
+{"seq": 18, "device": "desk", "kind": "flush", "at": 60, "unit": "f1", "ref": "F22", "epoch": 7}
+{"seq": 19, "device": "f1", "kind": "valve", "at": 61, "operation": "F22", "position": "drain", "stage": "received"}
+{"seq": 20, "device": "drain", "kind": "drain_hold", "from": 61, "until": 80, "unit": "f1", "verified": false}
+{"seq": 21, "device": "f1", "kind": "filter", "at": 90, "serial": "A-73", "type": "A", "epoch": 8}
